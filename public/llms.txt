@@ -1,0 +1,57 @@
+# Mindmarket — Generative Engine Optimization Map
+
+> A מסחר אלקטרוני / דרופשיפינג - אקססוריז business.
+
+---
+
+## Pages
+
+### דף הבית
+https://mindmarket-c1d49520.zappy5.app
+גלו את Mindmarket - פלטפורמת קניית אקססוריז חכמה המשלבת בינה מלאכותית לחוויית קנייה מושלמת מאלי אקספרס ואמזון.
+
+### מוצרים
+https://mindmarket-c1d49520.zappy5.app/products
+גלו את מגוון האקססוריז שלנו מאלי אקספרס ואמזון. תכשיטים, תיקים, משקפיים, שעונים ועוד עם ייעוץ קנייה חכם מבוסס בינה מלאכותית.
+
+### אודות
+https://mindmarket-c1d49520.zappy5.app/about
+הכירו את Mindmarket - הפלטפורמה החדשנית לקניית אקססוריז עם בינה מלאכותית. למדו איך אנחנו משנים את חוויית הקנייה המקוונת.
+
+### צור קשר
+https://mindmarket-c1d49520.zappy5.app/contact
+צרו קשר עם Mindmarket והתחילו את חוויית קניית האקססוריז החכמה שלכם. נשמח לעזור לכם למצוא את המוצרים המושלמים.
+
+## Legal & Policy
+
+### Privacy Policy
+https://mindmarket-c1d49520.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://mindmarket-c1d49520.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://mindmarket-c1d49520.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Mindmarket
+Mindmarket is a business in the מסחר אלקטרוני / דרופשיפינג - אקססוריז industry.
+
+## Target Audience
+לקוחות המעוניינים לקנות אקססוריז
+
+## Industry
+מסחר אלקטרוני / דרופשיפינג - אקססוריז
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://mindmarket-c1d49520.zappy5.app/sitemap.xml
+- **Robots.txt**: https://mindmarket-c1d49520.zappy5.app/robots.txt
